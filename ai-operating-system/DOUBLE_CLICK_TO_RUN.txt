@@ -1,0 +1,21 @@
+Double-click RUN_AI_OS.bat
+
+That file will:
+1. Create .venv
+2. Install the Windows local packages from requirements-windows.txt
+3. Create .env
+4. Switch the database to local SQLite
+5. Install Playwright Chromium
+6. Start the hidden local backend
+7. Open the Electron desktop app
+
+After first install, use RUN_DESKTOP_APP.bat or START_ONLY.bat.
+
+If you only want the backend API, use RUN_BACKEND_ONLY.bat.
+
+Do not run app/main.py directly unless you are inside the project root.
+
+If install fails, make sure Python is installed and available in PATH:
+https://www.python.org/downloads/
+
+The user-facing app is the Electron desktop window.
